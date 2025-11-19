@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liens Projets et Activités</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            color: #2a5298;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+        }
+        
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .category {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+        
+        .category-title {
+            color: #2a5298;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #eaeaea;
+            font-size: 1.5rem;
+        }
+        
+        .link-list {
+            list-style-type: none;
+        }
+        
+        .link-item {
+            margin-bottom: 12px;
+            padding: 10px;
+            border-radius: 5px;
+            transition: background-color 0.2s ease;
+        }
+        
+        .link-item:hover {
+            background-color: #f0f5ff;
+        }
+        
+        .link-item a {
+            text-decoration: none;
+            color: #333;
+            display: flex;
+            align-items: center;
+            font-weight: 500;
+        }
+        
+        .link-item a:hover {
+            color: #2a5298;
+        }
+        
+        .link-icon {
+            margin-right: 10px;
+            color: #2a5298;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: white;
+            font-size: 0.9rem;
+        }
+        
+        .signature {
+            color: #FFD700;
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-top: 10px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+        
+        @media (max-width: 768px) {
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Projets et Activités</h1>
+            <p class="subtitle">Liens vers les ressources vues depuis le 16 Octobre et à venir</p>
+        </header>
+        
+        <div class="links-grid">
+            <div class="category">
+                <h2 class="category-title">Programmation et Arduino</h2>
+                <ul class="link-list">
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/cpp/">
+                            <span class="link-icon">▶</span> C++ - Introduction
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/cpp1/">
+                            <span class="link-icon">▶</span> C++ - Suite
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/python/">
+                            <span class="link-icon">▶</span> Python
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/Arduino/">
+                            <span class="link-icon">▶</span> Arduino - Général
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/arduino1">
+                            <span class="link-icon">▶</span> Arduino - Partie 1
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/arduino2025/">
+                            <span class="link-icon">▶</span> Arduino 2025
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/arduino_LED/">
+                            <span class="link-icon">▶</span> Arduino - LED
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h2 class="category-title">Électronique et Électricité</h2>
+                <ul class="link-list">
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/vecteur/">
+                            <span class="link-icon">▶</span> Vecteurs
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/vecteur2/">
+                            <span class="link-icon">▶</span> Vecteurs - Partie 2
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/acdc/">
+                            <span class="link-icon">▶</span> AC/DC
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/tpacdc/">
+                            <span class="link-icon">▶</span> TP AC/DC
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/sin/">
+                            <span class="link-icon">▶</span> Signaux Sinusoïdaux
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/resistance">
+                            <span class="link-icon">▶</span> Résistances
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/ORT_Electrique/">
+                            <span class="link-icon">▶</span> ORT - Électrique
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h2 class="category-title">Projets et Simulations</h2>
+                <ul class="link-list">
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/projet1T/">
+                            <span class="link-icon">▶</span> Projet 1T
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/serre/">
+                            <span class="link-icon">▶</span> Projet Serre
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/sim/">
+                            <span class="link-icon">▶</span> Simulations
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/tpmix/">
+                            <span class="link-icon">▶</span> TP Mixte
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/nouveautp/">
+                            <span class="link-icon">▶</span> Nouveau TP
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/TP3/">
+                            <span class="link-icon">▶</span> TP3 - Irrigation Automatique
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/ORT_STI2D1/">
+                            <span class="link-icon">▶</span> ORT STI2D1
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h2 class="category-title">Systèmes Numériques</h2>
+                <ul class="link-list">
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/SC/">
+                            <span class="link-icon">▶</span> Systèmes de Conversion
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/HexDec/">
+                            <span class="link-icon">▶</span> Hexadécimal et Décimal
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/Hex/">
+                            <span class="link-icon">▶</span> Hexadécimal
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/ASCI/">
+                            <span class="link-icon">▶</span> Code ASCII
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/CAN/">
+                            <span class="link-icon">▶</span> Convertisseurs CAN
+                        </a>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="category">
+                <h2 class="category-title">Activités et QCM</h2>
+                <ul class="link-list">
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/activite0/">
+                            <span class="link-icon">▶</span> Activité 0
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/activite1/">
+                            <span class="link-icon">▶</span> Activité 1
+                        </a>
+                    </li>
+                    <li class="link-item">
+                        <a href="https://blorfan.github.io/QCMR/">
+                            <span class="link-icon">▶</span> QCM Résistances
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Page créée pour organiser les ressources pédagogiques - Tous droits réservés</p>
+            <p class="signature">Dr. A. BLORFAN 2025/2026 - Lycée ORT - Strasbourg - FRANCE</p>
+        </footer>
+    </div>
+</body>
+</html>
